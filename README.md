@@ -108,6 +108,7 @@ If you're ready to start your own project, below are links to stores where you c
 
 1. [Reichelt Elektronik](https://www.reichelt.de/de/en/cherry-mx-ultra-low-profile-rgb-pushbutton-module-cherry-mx6c-k3nb-p335040.html) - Germany, EU
 2. [Taobao](https://detail.1688.com/offer/681367194838.html) - Shenzhen, China
+3. [KeebSupply](https://keeb.supply/products/cherry-mx-ulp) - Germany, EU
 
 Remember, availability can vary based on your location and the store's stock levels.
 
